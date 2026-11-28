@@ -22,12 +22,6 @@ public projects to share what I learn.
 
 ---
 
-## Currently building
-- hourly-status-notifier: scheduled status notifier (Python, tests, GitHub Actions)
-- aws-s3-glue-athena: data lake on AWS with Terraform (in progress)
-
----
-
 ## Certificações
 
 <p align="center">
@@ -41,10 +35,16 @@ public projects to share what I learn.
     <img src="https://images.credly.com/size/680x680/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" width="130px" alt="AWS Certified Cloud Practitioner">
   </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
+  <!-- Dynatrace Essentials -->
+  <a href="https://www.credly.com/badges/c85d20fa-4c69-4253-8919-f350b3189338/public_url" target="_blank">
+    <img src="https://images.credly.com/size/220x220/images/6260bd98-5ea5-4e42-96bf-0bcea7f1a7df/blob" width="130px" alt="Dynatrace Essentials">
+  </a>
+
   <!-- New Relic Verified Foundation -->
   <a href="https://www.credential.net/187270918" target="_blank">
     <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/187270918" width="130px" alt="New Relic Verified Foundation">
   </a>
+
 </p>
 
 ---
